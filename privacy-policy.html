@@ -148,34 +148,36 @@
 <body>
 
 <header>
-  <div class="badge">iOS Game</div>
+  <div class="badge">Mobile Game · iOS &amp; Android</div>
   <h1>KopDash Co-op</h1>
   <p>Privacy Policy</p>
 </header>
 
 <main>
 
+  <div class="last-updated">Last updated: December 11, 2026</div>
+
   <!-- Overview -->
   <section>
     <h2>Overview</h2>
     <div class="card">
-      <p>KopDash Co-op ("we", "us", "the app") is a pixel art store management game for iPhone. This policy explains what data is collected when you play KopDash, how it is used, and your rights regarding that data.</p>
+      <p>KopDash (also published as <strong>KopDash Co-op</strong>, "we", "us", "the app") is a pixel art store management game for iOS and Android devices. This policy explains what data is collected or processed when you play KopDash, how it is used, and your rights regarding that data.</p>
       <div class="highlight">
-        KopDash does not require an account, does not collect your name or email address, and does not sell personal data to third parties.
+        KopDash does not require an account, does not directly collect your name or email address, and does not sell personal data to third parties.
       </div>
     </div>
   </section>
 
   <!-- Data We Collect -->
   <section>
-    <h2>Data We Collect</h2>
+    <h2>Data Collected &amp; Stored</h2>
     <div class="card">
 
       <h3>Game Save Data</h3>
-      <p>Your game progress (Rupiah, branch state, shelf levels, staff, album, settings) is saved <strong>locally on your device</strong> as an encrypted JSON file. If you enable iCloud in your device settings, the save file is also stored in your personal iCloud account. We never access or transmit your save data to our servers.</p>
+      <p>Your game progress (Rupiah, branch state, shelf levels, staff, album, and settings) is saved <strong>locally on your device</strong> in the app's private storage. If cloud backup is enabled in your device settings (<strong>Apple iCloud</strong> on iOS, or <strong>Android Auto Backup / Google Drive</strong> on Android), your save file may also be backed up automatically to your personal cloud account under Apple's or Google's standard data protections. We never access or transmit your save data to developer-operated servers.</p>
 
       <h3>Anonymous Usage Analytics</h3>
-      <p>We collect anonymous, aggregated events to understand how the game is played and to fix bugs. Examples of events logged:</p>
+      <p>On supported versions, the app may record anonymous, aggregated gameplay events to help us understand how the game is played and fix bugs (some platforms or builds may not transmit these events externally). Examples of gameplay events include:</p>
       <ul>
         <li>Session start and end</li>
         <li>Tutorial step reached</li>
@@ -186,16 +188,16 @@
         <li>Mission completed</li>
         <li>Rewarded ad viewed</li>
       </ul>
-      <p>These events contain <strong>no personal identifiers</strong>. They cannot be linked back to you.</p>
+      <p>These events contain <strong>no personal identifiers</strong> and cannot be linked back to you.</p>
 
       <h3>Advertising Data (Google AdMob)</h3>
       <p>KopDash shows optional rewarded ads powered by <strong>Google AdMob</strong>. Watching a rewarded ad is always voluntary — you are never required to watch an ad to play.</p>
-      <p>Before AdMob loads any ad, the app presents a consent form required by the Google User Messaging Platform (UMP). Depending on your choice:</p>
+      <p>To deliver, measure, and prevent fraud in ads, the Google Mobile Ads SDK may automatically collect and process device and usage data, including your device's advertising identifier (<strong>IDFA</strong> on iOS or <strong>Android Advertising ID / AAID</strong> on Android), <strong>IP address</strong> (used to infer approximate location), and <strong>app/ad interaction &amp; diagnostic data</strong>.</p>
       <ul>
-        <li><strong>If you consent</strong> — AdMob may use your Advertising ID (IDFA) to serve personalised ads. Apple will first ask for permission via the App Tracking Transparency (ATT) prompt.</li>
-        <li><strong>If you decline or opt out</strong> — AdMob serves non-personalised ads only. No IDFA is accessed.</li>
+        <li><strong>On iOS</strong> — Where applicable, the app uses Google's User Messaging Platform (UMP) and Apple's <strong>App Tracking Transparency (ATT)</strong> prompt before accessing your IDFA for personalised ads. If you decline or opt out, AdMob serves non-personalised ads only.</li>
+        <li><strong>On Android</strong> — AdMob serves ads in accordance with your regional consent settings and device ad preferences. You can reset or delete your Advertising ID or opt out of personalised ads in your Android device settings.</li>
       </ul>
-      <p>Google's privacy policy applies to data collected by AdMob: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+      <p>Google's privacy policies apply to data processed by AdMob: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
 
     </div>
   </section>
@@ -205,11 +207,11 @@
     <h2>How We Use Data</h2>
     <div class="card">
       <ul>
-        <li>To save and restore your game progress on your device and iCloud</li>
-        <li>To understand gameplay patterns and improve the game</li>
+        <li>To save and restore your game progress on your device and personal cloud backup (iCloud or Android Auto Backup)</li>
+        <li>To understand gameplay patterns and improve game stability</li>
         <li>To serve optional rewarded ads through Google AdMob</li>
       </ul>
-      <p style="margin-top:14px;">We do not use any data for marketing, profiling, or automated decision-making.</p>
+      <p style="margin-top:14px;">We do not directly collect account data, and we do not operate our own servers for marketing, user profiling, or automated decision-making.</p>
     </div>
   </section>
 
@@ -217,13 +219,17 @@
   <section>
     <h2>Third-Party Services</h2>
     <div class="card">
-      <h3>Google AdMob</h3>
-      <p>Ad network used for optional rewarded ads. May collect device identifiers for ad personalisation (with your consent via ATT).</p>
+      <h3>Google AdMob (Google Mobile Ads SDK)</h3>
+      <p>Ad network used for optional rewarded ads. May collect device identifiers (IDFA on iOS with your consent via ATT, or AAID on Android), IP address, diagnostics, and ad interaction data for ad delivery, measurement, and fraud prevention.</p>
       <p>Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
 
-      <h3>Apple iCloud</h3>
-      <p>If you enable iCloud sync, your save file is stored in your own iCloud account under Apple's standard data protection. We have no access to your iCloud data.</p>
+      <h3>Apple iCloud (iOS)</h3>
+      <p>If you enable iCloud sync on iOS, your save file is stored in your own iCloud account under Apple's standard data protection. We have no access to your iCloud data.</p>
       <p>Privacy policy: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></p>
+
+      <h3>Android Auto Backup / Google Drive (Android)</h3>
+      <p>If enabled on Android, your device may back up your local save file to your personal Google Drive account under Google's standard data protection. We have no access to your Google account or backup data.</p>
+      <p>Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
     </div>
   </section>
 
@@ -231,8 +237,8 @@
   <section>
     <h2>Children's Privacy</h2>
     <div class="card">
-      <p>KopDash is rated <strong>4+</strong> on the App Store. It does not knowingly collect personal information from children under 13. We do not display interest-based advertising to users who have indicated they are under the age of consent in their region.</p>
-      <p>If a parent or guardian believes their child has provided personal data, please contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a> and we will delete it promptly.</p>
+      <p>KopDash is intended for a general audience (rated <strong>4+</strong> on the Apple App Store and suitable for general audiences on Google Play). It does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your region). We do not knowingly display interest-based advertising to users who have indicated they are under the age of consent.</p>
+      <p>If a parent or guardian believes their child has provided personal data, please contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a> and we will assist promptly.</p>
     </div>
   </section>
 
@@ -240,10 +246,11 @@
   <section>
     <h2>Data Retention &amp; Deletion</h2>
     <div class="card">
-      <p><strong>Local save data</strong> is deleted when you uninstall the app.</p>
-      <p><strong>iCloud save data</strong> is deleted when you remove the app from iCloud Drive or delete your iCloud account.</p>
-      <p><strong>Anonymous analytics</strong> are retained in aggregated form and cannot be individually deleted because they are not linked to any identifier.</p>
-      <p>To request deletion of any data we may hold, contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a>.</p>
+      <p><strong>Local save data</strong> is deleted when you clear the app's data or uninstall KopDash.</p>
+      <p><strong>Cloud backup data</strong> is deleted when you remove the app's backup from iCloud Drive (iOS) or Google Drive / Android backup settings (Android).</p>
+      <p><strong>Anonymous analytics</strong> (where collected) are retained in aggregated form and cannot be individually deleted because they are not linked to any personal identifier.</p>
+      <p><strong>Advertising data</strong> collected by Google AdMob is retained according to Google's privacy policies. You can revoke tracking or reset/delete your Advertising ID on your device.</p>
+      <p>To request assistance or deletion of any data we may hold, contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a>.</p>
     </div>
   </section>
 
@@ -251,9 +258,13 @@
   <section>
     <h2>Your Rights</h2>
     <div class="card">
-      <p>Depending on your location, you may have rights under applicable privacy law (such as GDPR or CCPA) including the right to access, correct, or delete personal data we hold about you.</p>
-      <p>Because KopDash collects no account information, most requests can be fulfilled simply by uninstalling the app. For any other requests, contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a>.</p>
-      <p>You can withdraw your ATT consent at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong> on your iPhone.</p>
+      <p>Depending on your location, you may have rights under applicable privacy laws (such as GDPR, CCPA, or Indonesia's PDP Law) including the right to access, correct, or delete personal data.</p>
+      <p>Because KopDash collects no account information on developer servers, local game data can be removed simply by uninstalling the app. For any other requests, contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a>.</p>
+      <p>You can manage ad tracking preferences at any time on your device:</p>
+      <ul>
+        <li><strong>iOS:</strong> <strong>Settings → Privacy &amp; Security → Tracking</strong></li>
+        <li><strong>Android:</strong> <strong>Settings → Google → Ads</strong> (or <strong>Settings → Privacy → Ads</strong>)</li>
+      </ul>
     </div>
   </section>
 
@@ -269,7 +280,7 @@
   <section>
     <h2>Contact</h2>
     <div class="card">
-      <p>If you have any questions about this privacy policy or how your data is handled, please contact us:</p>
+      <p>If you have any questions about this privacy policy or how data is handled in KopDash, please contact us:</p>
       <p style="margin-top:10px;"><strong>Email:</strong> <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a></p>
     </div>
   </section>
@@ -277,7 +288,7 @@
 </main>
 
 <footer>
-  <p>© 2025 KopDash Co-op &nbsp;·&nbsp; <a href="support.html">Support</a></p>
+  <p>© 2026 KopDash Co-op &nbsp;·&nbsp; <a href="mailto:toya.luckyrich@gmail.com">Support</a></p>
 </footer>
 
 </body>
